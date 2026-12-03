@@ -10,5 +10,4 @@
 
 #include "MOUP/Resources/Version.xcconfig"
 #include "MOUP/Resources/GoogleConfig.xcconfig"
-#include "Pods/Target Support Files/Pods-MOUP/Pods-MOUP.debug.xcconfig"
 #include "NetworkConfig-Debug.xcconfig"
